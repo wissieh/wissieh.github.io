@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kanliao今日看料美好生活入口_每日看料精选_生活灵感平台</title>
+<meta name="description" content="kanliao今日看料美好生活入口是每日生活灵感看料平台，汇聚家居、穿搭、饮食与手作内容，提供挑料清单与精选合辑，帮助你把每个细节过成美好生活。">
+<meta name="keywords" content="kanliao今日看料,美好生活入口,每日看料,生活灵感,精选合辑">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="kanliao今日看料美好生活入口">
+<meta property="og:description" content="每日看料精选，把生活细节过成美好。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#15736b;
+  --main-dark:#0c4d47;
+  --main-soft:#e3f1ef;
+  --accent:#d97b3c;
+  --accent-soft:#fceee2;
+  --ink:#172523;
+  --ink-2:#43544f;
+  --line:#d7e2df;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(13,63,58,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--main-dark)}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--accent));display:inline-block}
+.logo small{display:block;font-size:.66rem;font-weight:600;color:var(--ink-2);letter-spacing:.14em;line-height:1}
+nav.mainnav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;font-size:.94rem}
+nav.mainnav a{padding:.35rem .2rem;border-bottom:2px solid transparent;color:var(--ink-2);transition:.2s}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{color:var(--main-dark);border-bottom-color:var(--accent);outline:none}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;color:var(--main-dark);font-size:.9rem}
+.head-tools{display:flex;gap:.5rem;align-items:center}
+.search-box{display:flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.28rem .55rem}
+.search-box input{border:0;outline:none;font-size:.88rem;width:9.5rem;background:transparent;color:var(--ink)}
+.search-box input:focus{width:12rem;transition:.25s}
+.search-box button{border:0;background:var(--main);color:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.8rem}
+.search-box button:hover{background:var(--main-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0f5f58 0%,#15736b 45%,#2a8f83 100%);
+  color:#eafaf7;
+  padding:3.6rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd2ac}
+.hero p.lead{font-size:1.02rem;color:#cdeae5;margin:0 0 1.4rem;max-width:44rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;border-radius:999px;padding:.7rem 1.35rem;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--accent);color:#3a1d07}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0913f;transform:translateY(-2px);outline:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eafaf7}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);outline:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#bfe2dc}
+
+/* section basics */
+section{padding:3.2rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.3rem,2.3vw,1.75rem);margin:0;letter-spacing:.01em}
+.sec-head p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem;max-width:46rem}
+.eyebrow{display:inline-block;font-size:.74rem;letter-spacing:.16em;color:var(--main);font-weight:800;text-transform:uppercase;margin-bottom:.4rem}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;padding:.38rem .95rem;font-size:.86rem;transition:.2s}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(13,63,58,.14);border-color:#bcdad5}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{position:absolute;left:.75rem;top:.75rem;background:rgba(12,77,71,.86);color:#eafaf7;font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.05em}
+.card-body{padding:1.05rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.04rem;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#6b7d78;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.act{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:.22rem .65rem;font-size:.78rem;color:var(--ink-2);transition:.2s}
+.act:hover{border-color:var(--main);color:var(--main-dark)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#8a3f0e;font-weight:700}
+.act:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:var(--card);font-size:.92rem}
+.empty-note.show{display:block}
+
+/* article list */
+.articles{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.list{display:grid;gap:1rem}
+.list-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem;display:grid;grid-template-columns:120px 1fr;gap:1rem;transition:.2s;box-shadow:var(--shadow)}
+.list-item:hover{border-color:#bcdad5;transform:translateX(3px)}
+.list-item img{border-radius:12px;aspect-ratio:1/1;object-fit:cover}
+.list-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.list-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.list-item .mini{font-size:.78rem;color:#6b7d78;margin-top:.4rem}
+.side{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.side h3{margin:0 0 .8rem;font-size:1.02rem}
+.side ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:var(--ink-2)}
+.side li{margin-bottom:.5rem}
+.quote{margin:1.2rem 0 0;padding:.9rem 1rem;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;font-size:.88rem;color:#7a3d12}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.step .num{font-size:1.7rem;font-weight:800;color:var(--main-soft);line-height:1;margin-bottom:.4rem}
+.step h3{margin:0 0 .4rem;font-size:.98rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;box-shadow:var(--shadow)}
+details[open]{border-color:#bcdad5}
+summary{cursor:pointer;font-weight:700;font-size:.96rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--main);font-weight:700}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 .2rem;font-size:.9rem;color:var(--ink-2)}
+
+/* cta band */
+.cta-band{background:linear-gradient(135deg,#0c4d47,#15736b 60%,#2f9488);color:#e9faf7;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;margin-bottom:1rem}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.cta-band p{margin:0;color:#c6e8e2;font-size:.94rem;max-width:40rem}
+
+/* footer */
+footer.site{background:#0b4340;color:#bcdcd7;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{color:#eafaf7;font-size:.95rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.86rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-grid a:hover{color:#ffd2ac}
+.foot-brand p{font-size:.86rem;line-height:1.8;margin:.6rem 0 0;max-width:22rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#94bdba}
+
+/* back to top + toast */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--main-dark);box-shadow:var(--shadow);font-size:1.05rem;opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--main);color:#fff;border-color:var(--main)}
+#toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#0c4d47;color:#eafaf7;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .articles{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.mainnav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:0;padding:.5rem 4%}
+  nav.mainnav li{border-bottom:1px solid var(--line)}
+  nav.mainnav li:last-child{border-bottom:0}
+  nav.mainnav a{display:block;padding:.75rem .2rem;border-bottom:0}
+  .search-box input{width:7rem}
+  .head-tools .search-box{display:none}
+  .grid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0}
+  .hero-stats{gap:1.2rem}
+  .list-item{grid-template-columns:84px 1fr}
+  .cta-band{padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top" aria-label="kanliao今日看料美好生活入口首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>kanliao今日看料<small>美好生活入口</small></span>
+    </a>
+    <nav class="mainnav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#kanliao">今日看料</a></li>
+        <li><a href="#topics">精选合辑</a></li>
+        <li><a href="#guide">看料指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">搜索看料内容</label>
+        <input id="searchInput" type="search" placeholder="搜索看料…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Daily Life Picks</span>
+        <h1 id="heroTitle">kanliao今日看料：把每一个日常细节，过成<em>美好生活入口</em></h1>
+        <p class="lead">每天打开一次，看到的是经过筛选的生活灵感看料——从家居软装、当季穿搭、家常饮食到手作器物。我们不追逐热闹，只把可靠、耐看、用得上手的内容摆在一起，让你在十分钟内找到今天想动手做的那一件小事。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#kanliao">查看今日看料</a>
+          <a class="btn btn-ghost" href="#guide">了解看料指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>累计精选看料</span></div>
+          <div><strong>36</strong><span>每周更新合辑</span></div>
+          <div><strong>9.2万</strong><span>读者持续订阅</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=70" alt="kanliao今日看料美好生活入口主题场景：洒满晨光的木质餐桌与绿植，呈现日常生活的美好灵感">
+      </figure>
+    </div>
+  </section>
+
+  <section id="kanliao" aria-labelledby="kanliaoTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Today's Picks</span>
+          <h2 id="kanliaoTitle">今日看料 · 值得停下脚步的六件小事</h2>
+          <p>这是 kanliao今日看料美好生活入口每天更新的核心栏目。每条看料都经过编辑试用与场景复核，尽量给出可执行的尺寸、用料与花费区间，方便你直接照着做。</p>
+        </div>
+      </div>
+
+      <div class="filters" id="filterBar" role="group" aria-label="看料分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="home" type="button">家居</button>
+        <button class="chip" data-filter="wear" type="button">穿搭</button>
+        <button class="chip" data-filter="food" type="button">饮食</button>
+        <button class="chip" data-filter="craft" type="button">手作</button>
+      </div>
+
+      <div class="grid" id="pickGrid">
+
+        <article class="card" data-cat="home" data-keywords="家居 灯光 玄关 收纳">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="家居看料：玄关处暖光壁灯照耀下的木质换鞋凳与藤编收纳筐">
+            <span class="tag">家居</span>
+          </div>
+          <div class="card-body">
+            <h3>玄关三件套：一盏暖灯、一张矮凳、一个藤筐</h3>
+            <p>入口处的秩序感决定了回家的第一口气。建议壁灯选 2700K 暖白光、离地 1.4 米；矮凳高度 40 至 45 厘米，坐下换鞋膝盖不顶；藤筐深度 32 厘米，刚好装下两双常穿的鞋。</p>
+            <div class="card-meta">
+              <span>看料编号 #L-2041</span>
+              <button class="act js-like" type="button" aria-label="为玄关三件套看料点赞">♥ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wear" data-keywords="穿搭 通勤 叠穿 色彩">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="穿搭看料：通勤风白衬衫与灰蓝针织叠穿的日常搭配示例">
+            <span class="tag">穿搭</span>
+          </div>
+          <div class="card-body">
+            <h3>秋冬通勤叠穿：用两种中性色撑起一周造型</h3>
+            <p>先定一个主色（比如雾霾蓝）和一个辅色（燕麦米），其余全部留白。衬衫领口露一指宽、针织下摆露出两指长，比例就稳了。面料上选精梳棉与羊毛混纺，暖气房里不闷、通勤路上不僵。</p>
+            <div class="card-meta">
+              <span>看料编号 #L-2042</span>
+              <button class="act js-like" type="button" aria-label="为通勤叠穿看料点赞">♥ <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="饮食 早餐 家常 食材">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=800&q=70" alt="饮食看料：白瓷盘中的家常早餐，包含煎蛋、时令蔬果与一杯温豆浆">
+            <span class="tag">饮食</span>
+          </div>
+          <div class="card-body">
+            <h3>十分钟早餐公式：一个蛋、一把菜、一份主食</h3>
+            <p>把早餐拆成三格：蛋白质用鸡蛋或豆制品，蔬菜用前一晚洗净的应季菜，主食选杂粮饭团或全麦面包。平底锅中小火，蛋液凝固前离火，口感更嫩。整餐成本控制在八元以内，营养结构却完整。</p>
+            <div class="card-meta">
+              <span>看料编号 #L-2043</span>
+              <button class="act js-like" type="button" aria-label="为早餐公式看料点赞">♥ <b>173</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft" data-keywords="手作 陶艺 器物 桌面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70" alt="手作看料：工作台上手捏陶杯的半成品与木质修坯工具">
+            <span class="tag">手作</span>
+          </div>
+          <div class="card-body">
+            <h3>周末手作：一只歪得刚好上手的陶杯</h3>
+            <p>杯壁厚度留 4 毫米左右，太薄易裂、太厚压手；杯口外翻一点点，喝水不呛。素烧后用哑光釉，颜色随窑变，每一只都不同。第一次做不必追求正圆，手痕本身就是看料里最耐看的部分。</p>
+            <div class="card-meta">
+              <span>看料编号 #L-2044</span>
+              <button class="act js-like" type="button" aria-label="为陶杯手作看料点赞">♥ <b>84</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-keywords="家居 绿植 阳台 采光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1462530260150-162092dbf011?auto=format&fit=crop&w=800&q=70" alt="家居看料：朝南阳台上的层架绿植，龟背竹与虎皮兰在自然光下舒展">
+            <span class="tag">家居</span>
+          </div>
+          <div class="card-body">
+            <h3>阳台绿植层架：按采光分区摆，成活率翻倍</h3>
+            <p>把阳台按光照分成强光、散射光、通风角三块：虎皮兰放强光，龟背竹与常春藤放散射光，蕨类靠内侧。浇水统一在上午，叶片不留水珠过夜。层架选可调节高度款，方便随植株长势调整间距。</p>
+            <div class="card-meta">
+              <span>看料编号 #L-2045</span>
+              <button class="act js-like" type="button" aria-label="为阳台绿植看料点赞">♥ <b>141</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="饮食 汤品 时令 锅具">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" alt="饮食看料：砂锅中翻滚的时令蔬菜汤，蒸汽升腾，桌面还有新鲜食材">
+            <span class="tag">饮食</span>
+          </div>
+          <div class="card-body">
+            <h3>一锅到底的时令汤：凉锅下料，小火慢煨</h3>
+            <p>根茎类切块冷水下锅，叶菜最后五分钟放。水开转小火，锅盖留一道缝，汤色清亮不浑。盐在关火前三十秒放，同样的盐量咸味更明显。砂锅蓄热好，关火后再焖十分钟，风味更融。</p>
+            <div class="card-meta">
+              <span>看料编号 #L-2046</span>
+              <button class="act js-like" type="button" aria-label="为时令汤品看料点赞">♥ <b>118</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关看料，换个关键词试试，例如“家居”“早餐”“手作”。</p>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Collections</span>
+          <h2 id="topicsTitle">精选合辑 · 本月热度最高的看料线索</h2>
+          <p>kanliao今日看料美好生活入口把零散内容整理成有脉络的合辑：一个主题、一份清单、几段可复用的做法。每篇都标注了收藏人数，方便你判断是否值得先存后看。</p>
+        </div>
+      </div>
+
+      <div class="articles">
+        <div class="list">
+          <article class="list-item">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=400&q=70" alt="合辑配图：书房书桌上的收纳盒、台灯与摊开的笔记本">
+            <div>
+              <h3>书房焕新合辑：从一盏灯开始改造四平方米</h3>
+              <p>先解决照明——台灯放在左前方（右手写字者），光源高度低于视线二十厘米。再解决桌面秩序，用统一的浅色收纳盒把文具、充电线、纸张分三层归位。</p>
+              <div class="mini">收藏 2.4k · 阅读时间 6 分钟</div>
+            </div>
+          </article>
+          <article class="list-item">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=400&q=70" alt="合辑配图：服装店陈列架上的当季基础款衣物，色调统一">
+            <div>
+              <h3>衣橱精简合辑：四十件单品穿满一季的配色逻辑</h3>
+              <p>把衣橱按色彩深浅纵向排列，深色靠左、浅色靠右，你会立刻看清缺什么。合辑给出六组可互相替换的配色，任意两件都能搭出完整造型，减少早晨决策成本。</p>
+              <div class="mini">收藏 1.9k · 阅读时间 5 分钟</div>
+            </div>
+          </article>
+          <article class="list-item">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=70" alt="合辑配图：餐桌上摆放的家常菜与新鲜的时令蔬果">
+            <div>
+              <h3>一周家常餐桌合辑：买菜清单与锅具轮换表</h3>
+              <p>按周规划采购，蔬菜分两次买以保持新鲜；锅具不追求多，一炒锅、一汤锅、一蒸屉覆盖九成菜式。合辑附赠可打印的采购清单模板。</p>
+              <div class="mini">收藏 3.1k · 阅读时间 7 分钟</div>
+            </div>
+          </article>
+          <article class="list-item">
+            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=400&q=70" alt="合辑配图：木质长桌上的手作器物与自然材质布料">
+            <div>
+              <h3>手作入门合辑：木、陶、藤三种材质的第一次尝试</h3>
+              <p>初学者建议从藤编杯垫开始，两小时可完成；木工先做小托盘，误差容得下；陶艺留到有工具场地时再试。合辑说明每种材质的工具门槛与安全要点。</p>
+              <div class="mini">收藏 1.2k · 阅读时间 5 分钟</div>
+            </div>
+          </article>
+        </div>
+
+        <aside class="side" aria-label="编辑推荐与数据观察">
+          <h3>编辑观察 · 今日看料背后的三个趋势</h3>
+          <ul>
+            <li>低饱和的灰蓝与雾绿在穿搭看料中的出现频率，本季比去年同期高出约四成，原因与室内照明变迁有关。</li>
+            <li>家居看料里，“可移动”替代了“固定定制”成为关键词：带轮推车、折叠餐边桌、可拆层架更受首次租房人群欢迎。</li>
+            <li>饮食看料中，单锅菜与十分钟方案占比上升，说明读者更在意“能不能今晚就做”，而不是“周末再学”。</li>
+            <li>手作类看料的收藏转化率最高，达到 21%，但完成率偏低，说明内容还需要更清晰的工具清单与耗时预估。</li>
+          </ul>
+          <p class="quote">我们判断一条看料是否值得上线，看三件事：能不能今晚照做、做完有没有长期价值、出错时是否好补救。三条都过，才进入今日看料。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">How It Works</span>
+          <h2 id="guideTitle">看料指南 · 四步找到属于你的美好生活入口</h2>
+          <p>kanliao今日看料美好生活入口不提供无止境的浏览，而是给出明确的路径。按下面四步走，大多数读者能在十五分钟内找到今天真正想做的事。</p>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>先定场景，再选品类</h3>
+          <p>从“玄关、书桌、阳台、通勤路上、周末厨房”这类真实场景出发，比起泛泛选择家居或饮食，命中率高出许多。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>核对你的约束条件</h3>
+          <p>预算、可用时间、是否需要工具、居住是否租赁，这四项决定了看料能否落地。看料详情页会标注这些参数。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>只收藏，当天不囤积</h3>
+          <p>建议每次最多收藏两条，周末再回来做。收藏夹按场景分组，避免变成又一个无用的清单。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>记录一次真实反馈</h3>
+          <p>做完之后回看料页留下尺寸、耗时、花费的补充，你的补充会成为下一位读者的判断依据，这也是看料库越来越准的原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faqTitle">常见问答 · 关于 kanliao今日看料美好生活入口</h2>
+          <p>整理自读者最常提出的疑问，涵盖内容来源、使用方式与更新节奏。</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>今日看料的内容是怎么筛选出来的？</summary>
+          <p>每条看料先由编辑提出选题，再按“场景真实、当天可做、长期可用、出错可补救”四条标准复核。能同时满足四条的内容才进入候选池，随后补充具体尺寸、用料、花费与耗时。最终上线前还会做一次家庭场景实测，确保描述与实际一致。</p>
+        </details>
+        <details>
+          <summary>美好生活入口里的合辑和每日看料有什么区别？</summary>
+          <p>每日看料是单点内容，解决一件具体的小事；合辑是主题化的整合，把若干每日看料按一条脉络串起来，帮助你在较短时间内形成完整判断。如果你刚接触这里，建议先看合辑建立框架，再回到每日看料补充细节。</p>
+        </details>
+        <details>
+          <summary>看料里的花费区间和尺寸数据可信吗？</summary>
+          <p>尺寸来自实测与行业常见规格，花费区间取自多城市样本中位数，并标注了偏低与偏高的两端。由于地区与选购渠道差异较大，区间本身只作为预算参考；建议在看料页面下方查看读者的补充记录，往往比单一数字更有参考价值。</p>
+        </details>
+        <details>
+          <summary>可以提交自己的看料内容吗？</summary>
+          <p>可以。我们欢迎带具体细节的实践记录：所用工具、实际耗时、遇到的问题与修补方式。投稿入口在页面底部的“加入我们”区域，提交后通常在五个工作日内收到回复，无论采用与否都会说明理由。</p>
+        </details>
+        <details>
+          <summary>更新频率是怎样的？</summary>
+          <p>每日看料栏目每个工作日更新，周末以合辑方式汇总；每月末发布一次趋势观察，梳理当月读者收藏与完成数据的变化。遇到明显的季节节点，例如换季与节假日前后，会额外推出专题合辑。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">成为看料贡献者，把你的实践写进美好生活入口</h2>
+          <p>如果你也习惯把日常整理成可复用的经验，欢迎加入 kanliao今日看料的内容共创。我们更看重细节与诚实：失败的部分、花了多久、值不值得再做一次，这些比漂亮的成片更有价值。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top:1.3rem;grid-template-columns:repeat(3,1fr)">
+        <article class="card" style="box-shadow:none">
+          <div class="card-body">
+            <h3>看料投稿</h3>
+            <p>提交一段真实的生活实践记录，附上尺寸、耗时与花费，说明你遇到的坑和怎么解决。采用后会署上你的名字，并加入专属标签。</p>
+          </div>
+        </article>
+        <article class="card" style="box-shadow:none">
+          <div class="card-body">
+            <h3>场景补充</h3>
+            <p>发现某条看料在你的城市或户型的实际做法不同，可以留下补充说明，我们会核验后更新到页面正文，并注明来源。</p>
+          </div>
+        </article>
+        <article class="card" style="box-shadow:none">
+          <div class="card-body">
+            <h3>合辑共创</h3>
+            <p>有想做的主题合辑，比如“三平米阳台的四季”或“一人食的十种锅”，欢迎提出大纲，编辑会与你一起把内容梳理清楚。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="color:#eafaf7"><span class="dot" aria-hidden="true"></span><span>kanliao今日看料</span></div>
+        <p>kanliao今日看料美好生活入口，每日整理经过实测的生活灵感看料，涵盖家居、穿搭、饮食与手作，帮助你把生活细节做得更好一点。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#kanliao">今日看料</a></li>
+          <li><a href="#topics">精选合辑</a></li>
+          <li><a href="#guide">看料指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#kanliao">家居空间与收纳</a></li>
+          <li><a href="#kanliao">当季穿搭与配色</a></li>
+          <li><a href="#kanliao">家常饮食与锅具</a></li>
+          <li><a href="#kanliao">手作器物与工具</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#join">场景补充</a></li>
+          <li><a href="#join">合辑共创</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 kanliao今日看料美好生活入口 · 生活灵感看料平台</span>
+      <span>本站内容为编辑整理与读者实践记录，供生活参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "kanliao今日看料美好生活入口",
+      "alternateName": "kanliao今日看料",
+      "description": "每日生活灵感看料平台，汇聚家居、穿搭、饮食与手作内容，提供挑料清单与精选合辑。",
+      "inLanguage": "zh-CN",
+      "url": "#"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "kanliao今日看料",
+      "slogan": "把每一个日常细节，过成美好生活入口",
+      "areaServed": "CN",
+      "description": "kanliao今日看料美好生活入口内容团队，负责每日看料筛选、合辑整理与读者实践记录核验。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "今日看料的内容是怎么筛选出来的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每条看料先由编辑提出选题，再按场景真实、当天可做、长期可用、出错可补救四条标准复核，并补充尺寸、用料、花费与耗时后上线。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "美好生活入口里的合辑和每日看料有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每日看料是单点内容，解决一件具体小事；合辑是主题化整合，把若干看料按一条脉络串起来，便于形成完整判断。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以提交自己的看料内容吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，欢迎提交带具体细节的实践记录，包括工具、耗时、问题与修补方式，提交后通常在五个工作日内回复。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2000);
+  }
+
+  document.querySelectorAll('.js-like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if (btn.classList.toggle('on')) {
+        numEl.textContent = n + 1;
+        showToast('已为这条看料点赞');
+      } else {
+        numEl.textContent = n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  var grid = document.getElementById('pickGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+  var currentQuery = '';
+
+  function applyFilter() {
+    var visible = 0;
+    var q = currentQuery.trim().toLowerCase();
+    cards.forEach(function (card) {
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if (ok) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    applyFilter();
+    if (cards.some(function (c) { return c.style.display !== 'none'; })) {
+      showToast('已筛选“' + (currentQuery || currentCat) + '”相关看料');
+      document.getElementById('kanliao').scrollIntoView({ behavior: 'smooth' });
+    } else {
+      showToast('暂无匹配看料，试试其他关键词');
+    }
+  });
+
+  searchInput.addEventListener('input', function () {
+    currentQuery = searchInput.value;
+    applyFilter();
+  });
+
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('本页链接已复制');
+      }).catch(function () {
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast('本页链接已复制');
+    } catch (err) {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 520) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
